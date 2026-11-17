@@ -2,6 +2,7 @@
 title: "CarPlay only starts sometimes: a case after a retrofit"
 description: "AMG GT S with a retrofitted NTG5.5 head unit: wired CarPlay came after minutes or not at all. How we found the lead, what we changed and how we test it."
 date: 2026-11-09
+updated: 2026-11-17
 slug: carplay-not-starting-after-retrofit
 status: in-test
 vehicle: "Mercedes-AMG GT S (C190), 2016"
@@ -9,7 +10,7 @@ topic: "Apple CarPlay · NTG5.5 · Retrofit"
 ---
 
 > [!NOTE]
-> **Status 9 November 2026:** the changes have been active since 8 November 2026 and the long-term test is running. We add new results to the log below, with the date.
+> **Status 17 November 2026:** since 13 November CarPlay has started without a single failure, including 8 to 9 starts in one day (phone plugged in at the start each time). The long-term test continues; every result is in the log below, with the date.
 
 ## The car
 
@@ -76,6 +77,9 @@ An intermittent fault is only fixed once it stays away for a long time. So:
 
 - **8 November 2026:** changes coded, coding checked after a full power disconnect. CarPlay starts on the first attempt.
 - **9 November 2026:** article published. Long-term test running.
+- **12 November 2026:** after a few days without a failure, CarPlay did not start again. The head unit reported several times in a row that CarPlay could not be started, for about 40 minutes. The phone had only been plugged in once the car had already been running for 2 to 3 minutes. After switching off and on again, with the phone plugged in during the start-up animation, CarPlay came up straight away.
+- **13 to 16 November 2026:** phone always plugged in before the start or right after it. Mostly two drives a day of about an hour each, plus 8 to 9 starts in one day on 16 November. Not a single failure, no error message.
+- **17 November 2026:** interim result: with the phone plugged in at the start, CarPlay has run without a failure since 13 November. Still open: whether it also starts reliably when the phone is plugged in later. The test continues.
 
 ## What we take away
 

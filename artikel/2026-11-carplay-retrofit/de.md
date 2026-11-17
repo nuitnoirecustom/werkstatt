@@ -2,6 +2,7 @@
 title: "CarPlay startet nur manchmal: ein Fall nach dem Retrofit"
 description: "AMG GT S mit nachgerüstetem NTG5.5: CarPlay per Kabel kam mal nach Minuten, mal gar nicht. Wie wir die Spur fanden, was wir änderten und wie wir testen."
 date: 2026-11-09
+updated: 2026-11-17
 slug: carplay-startet-nicht-nach-retrofit
 status: in-test
 vehicle: "Mercedes-AMG GT S (C190), 2016"
@@ -9,7 +10,7 @@ topic: "Apple CarPlay · NTG5.5 · Retrofit"
 ---
 
 > [!NOTE]
-> **Stand 9. November 2026:** Die Änderungen sind seit dem 8. November 2026 aktiv, der Langzeittest läuft. Neue Ergebnisse tragen wir unten im Verlauf mit Datum ein.
+> **Stand 17. November 2026:** Seit dem 13. November startet CarPlay ohne einen einzigen Ausfall, auch bei 8 bis 9 Starts an einem Tag (Telefon jeweils beim Start eingesteckt). Der Langzeittest läuft weiter, alle Ergebnisse stehen unten im Verlauf mit Datum.
 
 ## Das Fahrzeug
 
@@ -76,6 +77,9 @@ Ein sporadischer Fehler ist erst behoben, wenn er über längere Zeit nicht wied
 
 - **8. November 2026:** Änderungen codiert, Codierung nach Stromtrennung geprüft. CarPlay startet beim ersten Versuch.
 - **9. November 2026:** Artikel veröffentlicht. Langzeittest läuft.
+- **12. November 2026:** Nach einigen Tagen ohne Ausfall startete CarPlay wieder nicht. Das Headunit meldete mehrmals hintereinander, CarPlay könne nicht gestartet werden, rund 40 Minuten lang. Das Telefon war erst eingesteckt worden, als das Fahrzeug schon 2 bis 3 Minuten lief. Nach Aus- und Wiedereinschalten, Telefon während der Startanimation eingesteckt, kam CarPlay sofort.
+- **13. bis 16. November 2026:** Telefon immer vor dem Start oder gleich nach dem Start eingesteckt. Meist zwei Fahrten pro Tag von etwa einer Stunde, am 16. November dazu 8 bis 9 Starts an einem Tag. Kein einziger Ausfall, keine Fehlermeldung.
+- **17. November 2026:** Zwischenstand: Wird das Telefon beim Start eingesteckt, läuft CarPlay seit dem 13. November ohne Ausfall. Offen ist noch, ob es auch beim späteren Einstecken zuverlässig startet. Der Test läuft weiter.
 
 ## Was wir daraus mitnehmen
 

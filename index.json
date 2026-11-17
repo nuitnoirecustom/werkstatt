@@ -3,7 +3,7 @@
     {
       "id": "2026-11-carplay-retrofit",
       "date": "2026-11-09",
-      "updated": null,
+      "updated": "2026-11-17",
       "status": "in-test",
       "vehicle": "Mercedes-AMG GT S (C190), 2016",
       "topic": "Apple CarPlay · NTG5.5 · Retrofit",
@@ -21,7 +21,7 @@
           "title": "CarPlay only starts sometimes: a case after a retrofit",
           "description": "AMG GT S with a retrofitted NTG5.5 head unit: wired CarPlay came after minutes or not at all. How we found the lead, what we changed and how we test it.",
           "file": "artikel/2026-11-carplay-retrofit/en.md",
-          "minutes": 4
+          "minutes": 5
         }
       }
     }
