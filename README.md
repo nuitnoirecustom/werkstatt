@@ -9,6 +9,9 @@ On the website / Auf der Website: [nuitnoirecustom.ch/werkstatt](https://nuitnoi
 ## Articles / Artikel
 
 <!-- ARTIKEL:START -->
+- **2026-12-06** · Cabine Noire · Monolith
+  [Cabine Noire: unsere Airbrush-Kabine aus dem 3D-Drucker, kostenlos zum Nachdrucken](artikel/2026-12-cabine-noire/de.md) · [Website](https://nuitnoirecustom.ch/werkstatt/cabine-noire-airbrush-kabine-3d-druck)  
+  EN: [Cabine Noire: our 3D-printable airbrush booth, free to print](artikel/2026-12-cabine-noire/en.md) · [Website](https://nuitnoirecustom.ch/en/workshop/cabine-noire-3d-printed-airbrush-booth)
 - **2026-11-09** · Mercedes-AMG GT S (C190), 2016
   [CarPlay startet nur manchmal: ein Fall nach dem Retrofit](artikel/2026-11-carplay-retrofit/de.md) · [Website](https://nuitnoirecustom.ch/werkstatt/carplay-startet-nicht-nach-retrofit)  
   EN: [CarPlay only starts sometimes: a case after a retrofit](artikel/2026-11-carplay-retrofit/en.md) · [Website](https://nuitnoirecustom.ch/en/workshop/carplay-not-starting-after-retrofit)

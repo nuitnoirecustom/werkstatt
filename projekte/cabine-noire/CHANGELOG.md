@@ -6,6 +6,7 @@ Checked in CAD, not test-printed.
 
 - Grille rebuilt as a thin-wall part: two 1.6 mm slotted walls, a 2.4 mm frame, tie bars and two shelves. About 370 g and 15 hours less.
 - Plastic and time now come from slicing every file (PrusaSlicer 2.7.2) instead of a formula: 5.6 kg and 142 hours with the recommended light profile.
+- Assembly animation: after its checked path every part moves on to its own place, so nothing overlaps when the booth is taken apart (bounding boxes of all parts checked, 0 overlaps). Frame 1 is the assembled booth, frame 394 is everything apart, frames 412 to 772 put it back together.
 
 ## 2.4 (6 December 2026, not published)
 

@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "id": "2026-12-cabine-noire",
+      "date": "2026-12-06",
+      "updated": null,
+      "status": "open",
+      "vehicle": "Cabine Noire · Monolith",
+      "topic": "3D-Druck · Airbrush · Werkzeug für die Werkbank",
+      "cover": "bilder/titel.jpg",
+      "langs": {
+        "de": {
+          "slug": "cabine-noire-airbrush-kabine-3d-druck",
+          "title": "Cabine Noire: unsere Airbrush-Kabine aus dem 3D-Drucker, kostenlos zum Nachdrucken",
+          "description": "Eine Airbrush-Absaugkabine zum Selberdrucken: Drehteller mit Drehknopf, gedruckte Schrauben, freie Dateien. Im CAD geprüft, noch nicht gedruckt.",
+          "file": "artikel/2026-12-cabine-noire/de.md",
+          "minutes": 5
+        },
+        "en": {
+          "slug": "cabine-noire-3d-printed-airbrush-booth",
+          "title": "Cabine Noire: our 3D-printable airbrush booth, free to print",
+          "description": "An airbrush spray booth you print yourself: knob-driven turntable, printed bolts, free files. Checked in CAD, not printed yet.",
+          "file": "artikel/2026-12-cabine-noire/en.md",
+          "minutes": 6
+        }
+      }
+    },
+    {
       "id": "2026-11-carplay-retrofit",
       "date": "2026-11-09",
       "updated": "2026-11-17",

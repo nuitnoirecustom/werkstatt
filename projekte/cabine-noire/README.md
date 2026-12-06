@@ -70,7 +70,7 @@ The order matters: many bolts sit inside the hollow side walls and are covered l
 | Folder | Content |
 |---|---|
 | `stl/` | all printed parts in print position, millimetres, plus `test_coupon.stl` |
-| `model/` | `NN_monolith_v2_5.blend` (with fans, filter and LED as reference bodies; untick the collection "7 Bought parts" to hide them) and `NN_monolith_v2_5_print.blend` (printed parts only). Both contain the assembly animation and a working gear rig: turn the knob and the table follows |
+| `model/` | `NN_monolith_v2_5.blend` (with fans, filter and LED as reference bodies; untick the collection "7 Bought parts" to hide them) and `NN_monolith_v2_5_print.blend` (printed parts only). Both contain the assembly animation (frame 1 assembled, frame 394 everything apart with no part overlapping another, back together by frame 772) and a working gear rig: turn the knob and the table follows |
 | `source/` | the Python scripts that build the whole model in Blender and run the checks |
 | `docs/` | printing, assembly, verification |
 | `images/` | renders |
