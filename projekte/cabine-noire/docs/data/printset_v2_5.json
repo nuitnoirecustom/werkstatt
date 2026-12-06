@@ -1,0 +1,957 @@
+{
+ "rows": [
+  {
+   "file": "base_L.stl",
+   "part": "base_L",
+   "qty": 1,
+   "group": "1 основание",
+   "down": "-z",
+   "size": [
+    250.0,
+    330.0,
+    58.0
+   ],
+   "volume_cm3": 1268.0,
+   "extruded_cm3": 384.9,
+   "mass_g": 477.3,
+   "contact_cm2": 797.7,
+   "overhang_cm2": 64.6,
+   "tris": 17724
+  },
+  {
+   "file": "base_R.stl",
+   "part": "base_R",
+   "qty": 1,
+   "group": "1 основание",
+   "down": "-z",
+   "size": [
+    272.0,
+    330.0,
+    58.0
+   ],
+   "volume_cm3": 1298.8,
+   "extruded_cm3": 393.8,
+   "mass_g": 488.3,
+   "contact_cm2": 828.5,
+   "overhang_cm2": 61.6,
+   "tris": 17570
+  },
+  {
+   "file": "rear_base_L.stl",
+   "part": "rear_base_L",
+   "qty": 1,
+   "group": "6 задний модуль",
+   "down": "+x",
+   "size": [
+    79.0,
+    110.0,
+    250.0
+   ],
+   "volume_cm3": 458.1,
+   "extruded_cm3": 166.2,
+   "mass_g": 206.1,
+   "contact_cm2": 64.0,
+   "overhang_cm2": 61.4,
+   "tris": 7728
+  },
+  {
+   "file": "rear_base_R.stl",
+   "part": "rear_base_R",
+   "qty": 1,
+   "group": "6 задний модуль",
+   "down": "-x",
+   "size": [
+    79.0,
+    110.0,
+    250.0
+   ],
+   "volume_cm3": 449.4,
+   "extruded_cm3": 163.9,
+   "mass_g": 203.3,
+   "contact_cm2": 63.9,
+   "overhang_cm2": 59.7,
+   "tris": 4960
+  },
+  {
+   "file": "roof_L.stl",
+   "part": "roof_L",
+   "qty": 1,
+   "group": "3 корпус",
+   "down": "+z",
+   "size": [
+    250.0,
+    330.0,
+    30.0
+   ],
+   "volume_cm3": 842.7,
+   "extruded_cm3": 288.9,
+   "mass_g": 358.2,
+   "contact_cm2": 706.2,
+   "overhang_cm2": 63.4,
+   "tris": 31566
+  },
+  {
+   "file": "roof_R.stl",
+   "part": "roof_R",
+   "qty": 1,
+   "group": "3 корпус",
+   "down": "+z",
+   "size": [
+    250.0,
+    330.0,
+    30.0
+   ],
+   "volume_cm3": 829.7,
+   "extruded_cm3": 283.8,
+   "mass_g": 351.9,
+   "contact_cm2": 706.2,
+   "overhang_cm2": 63.2,
+   "tris": 24160
+  },
+  {
+   "file": "rear_roof_L.stl",
+   "part": "rear_roof_L",
+   "qty": 1,
+   "group": "6 задний модуль",
+   "down": "+x",
+   "size": [
+    51.0,
+    110.0,
+    250.0
+   ],
+   "volume_cm3": 349.5,
+   "extruded_cm3": 122.5,
+   "mass_g": 151.9,
+   "contact_cm2": 32.8,
+   "overhang_cm2": 33.8,
+   "tris": 7492
+  },
+  {
+   "file": "rear_roof_R.stl",
+   "part": "rear_roof_R",
+   "qty": 1,
+   "group": "6 задний модуль",
+   "down": "-x",
+   "size": [
+    51.0,
+    110.0,
+    250.0
+   ],
+   "volume_cm3": 343.4,
+   "extruded_cm3": 120.7,
+   "mass_g": 149.7,
+   "contact_cm2": 32.7,
+   "overhang_cm2": 33.0,
+   "tris": 5024
+  },
+  {
+   "file": "ceiling_L.stl",
+   "part": "ceiling_L",
+   "qty": 1,
+   "group": "4 вкладыши",
+   "down": "+z",
+   "size": [
+    219.6,
+    328.0,
+    8.0
+   ],
+   "volume_cm3": 525.4,
+   "extruded_cm3": 188.1,
+   "mass_g": 233.2,
+   "contact_cm2": 717.7,
+   "overhang_cm2": 0.0,
+   "tris": 738
+  },
+  {
+   "file": "ceiling_R.stl",
+   "part": "ceiling_R",
+   "qty": 1,
+   "group": "4 вкладыши",
+   "down": "+z",
+   "size": [
+    219.6,
+    328.0,
+    8.0
+   ],
+   "volume_cm3": 525.6,
+   "extruded_cm3": 188.1,
+   "mass_g": 233.3,
+   "contact_cm2": 718.5,
+   "overhang_cm2": 0.0,
+   "tris": 540
+  },
+  {
+   "file": "floor_L.stl",
+   "part": "floor_L",
+   "qty": 1,
+   "group": "4 вкладыши",
+   "down": "-z",
+   "size": [
+    220.0,
+    324.0,
+    7.0
+   ],
+   "volume_cm3": 213.5,
+   "extruded_cm3": 108.6,
+   "mass_g": 134.6,
+   "contact_cm2": 533.1,
+   "overhang_cm2": 0.0,
+   "tris": 230
+  },
+  {
+   "file": "floor_R.stl",
+   "part": "floor_R",
+   "qty": 1,
+   "group": "4 вкладыши",
+   "down": "-z",
+   "size": [
+    220.0,
+    324.0,
+    7.0
+   ],
+   "volume_cm3": 213.5,
+   "extruded_cm3": 108.6,
+   "mass_g": 134.6,
+   "contact_cm2": 533.1,
+   "overhang_cm2": 0.0,
+   "tris": 234
+  },
+  {
+   "file": "cassette_L.stl",
+   "part": "cassette_L",
+   "qty": 1,
+   "group": "5 решётка и фильтр",
+   "down": "-z",
+   "size": [
+    219.5,
+    16.0,
+    294.0
+   ],
+   "volume_cm3": 162.4,
+   "extruded_cm3": 162.4,
+   "mass_g": 201.4,
+   "contact_cm2": 35.1,
+   "overhang_cm2": 90.4,
+   "tris": 13778
+  },
+  {
+   "file": "cassette_R.stl",
+   "part": "cassette_R",
+   "qty": 1,
+   "group": "5 решётка и фильтр",
+   "down": "-z",
+   "size": [
+    219.5,
+    16.0,
+    294.0
+   ],
+   "volume_cm3": 162.4,
+   "extruded_cm3": 162.4,
+   "mass_g": 201.4,
+   "contact_cm2": 35.1,
+   "overhang_cm2": 90.4,
+   "tris": 13782
+  },
+  {
+   "file": "filter_support_L.stl",
+   "part": "filter_support_L",
+   "qty": 1,
+   "group": "5 решётка и фильтр",
+   "down": "-y",
+   "size": [
+    223.6,
+    299.4,
+    3.0
+   ],
+   "volume_cm3": 63.3,
+   "extruded_cm3": 46.6,
+   "mass_g": 57.8,
+   "contact_cm2": 211.0,
+   "overhang_cm2": 0.0,
+   "tris": 1248
+  },
+  {
+   "file": "filter_support_R.stl",
+   "part": "filter_support_R",
+   "qty": 1,
+   "group": "5 решётка и фильтр",
+   "down": "-y",
+   "size": [
+    223.6,
+    299.4,
+    3.0
+   ],
+   "volume_cm3": 63.3,
+   "extruded_cm3": 46.6,
+   "mass_g": 57.8,
+   "contact_cm2": 211.0,
+   "overhang_cm2": 0.0,
+   "tris": 1248
+  },
+  {
+   "file": "back_panel_L.stl",
+   "part": "back_panel_L",
+   "qty": 1,
+   "group": "6 задний модуль",
+   "down": "-y",
+   "size": [
+    224.0,
+    300.0,
+    6.0
+   ],
+   "volume_cm3": 359.5,
+   "extruded_cm3": 151.1,
+   "mass_g": 187.3,
+   "contact_cm2": 599.1,
+   "overhang_cm2": 0.0,
+   "tris": 2564
+  },
+  {
+   "file": "back_panel_R.stl",
+   "part": "back_panel_R",
+   "qty": 1,
+   "group": "6 задний модуль",
+   "down": "-y",
+   "size": [
+    224.0,
+    300.0,
+    6.0
+   ],
+   "volume_cm3": 359.5,
+   "extruded_cm3": 151.1,
+   "mass_g": 187.3,
+   "contact_cm2": 599.1,
+   "overhang_cm2": 0.0,
+   "tris": 2556
+  },
+  {
+   "file": "side_L.stl",
+   "part": "side_L",
+   "qty": 1,
+   "group": "3 корпус",
+   "down": "-x",
+   "size": [
+    300.0,
+    330.0,
+    26.0
+   ],
+   "volume_cm3": 810.0,
+   "extruded_cm3": 299.6,
+   "mass_g": 371.5,
+   "contact_cm2": 889.7,
+   "overhang_cm2": 46.3,
+   "tris": 11000
+  },
+  {
+   "file": "side_R.stl",
+   "part": "side_R",
+   "qty": 1,
+   "group": "3 корпус",
+   "down": "+x",
+   "size": [
+    300.0,
+    330.0,
+    26.0
+   ],
+   "volume_cm3": 810.0,
+   "extruded_cm3": 299.6,
+   "mass_g": 371.5,
+   "contact_cm2": 889.7,
+   "overhang_cm2": 46.3,
+   "tris": 11016
+  },
+  {
+   "file": "rear_side_L.stl",
+   "part": "rear_side_L",
+   "qty": 1,
+   "group": "6 задний модуль",
+   "down": "-x",
+   "size": [
+    300.0,
+    110.0,
+    46.0
+   ],
+   "volume_cm3": 569.5,
+   "extruded_cm3": 204.3,
+   "mass_g": 253.4,
+   "contact_cm2": 288.0,
+   "overhang_cm2": 36.0,
+   "tris": 13256
+  },
+  {
+   "file": "rear_side_R.stl",
+   "part": "rear_side_R",
+   "qty": 1,
+   "group": "6 задний модуль",
+   "down": "+x",
+   "size": [
+    300.0,
+    110.0,
+    46.0
+   ],
+   "volume_cm3": 569.5,
+   "extruded_cm3": 204.3,
+   "mass_g": 253.4,
+   "contact_cm2": 288.0,
+   "overhang_cm2": 36.0,
+   "tris": 13244
+  },
+  {
+   "file": "side_liner_L.stl",
+   "part": "side_liner_L",
+   "qty": 1,
+   "group": "4 вкладыши",
+   "down": "-x",
+   "size": [
+    298.3,
+    324.0,
+    4.0
+   ],
+   "volume_cm3": 384.2,
+   "extruded_cm3": 192.2,
+   "mass_g": 238.3,
+   "contact_cm2": 966.5,
+   "overhang_cm2": 0.0,
+   "tris": 24
+  },
+  {
+   "file": "side_liner_R.stl",
+   "part": "side_liner_R",
+   "qty": 1,
+   "group": "4 вкладыши",
+   "down": "+x",
+   "size": [
+    298.3,
+    324.0,
+    4.0
+   ],
+   "volume_cm3": 384.2,
+   "extruded_cm3": 192.2,
+   "mass_g": 238.3,
+   "contact_cm2": 966.5,
+   "overhang_cm2": 0.0,
+   "tris": 24
+  },
+  {
+   "file": "table_gear.stl",
+   "part": "table_gear",
+   "qty": 1,
+   "group": "2 механика",
+   "down": "-z",
+   "size": [
+    164.0,
+    164.0,
+    49.0
+   ],
+   "volume_cm3": 110.4,
+   "extruded_cm3": 47.3,
+   "mass_g": 58.7,
+   "contact_cm2": 129.2,
+   "overhang_cm2": 1.7,
+   "tris": 6852
+  },
+  {
+   "file": "idler_gear.stl",
+   "part": "idler_gear",
+   "qty": 1,
+   "group": "2 механика",
+   "down": "-z",
+   "size": [
+    132.0,
+    132.0,
+    6.0
+   ],
+   "volume_cm3": 54.4,
+   "extruded_cm3": 26.2,
+   "mass_g": 32.4,
+   "contact_cm2": 90.6,
+   "overhang_cm2": 0.0,
+   "tris": 4948
+  },
+  {
+   "file": "pinion_bevel.stl",
+   "part": "pinion_bevel",
+   "qty": 1,
+   "group": "2 механика",
+   "down": "-z",
+   "size": [
+    36.0,
+    36.0,
+    13.3
+   ],
+   "volume_cm3": 5.5,
+   "extruded_cm3": 3.9,
+   "mass_g": 4.8,
+   "contact_cm2": 7.0,
+   "overhang_cm2": 2.6,
+   "tris": 3490
+  },
+  {
+   "file": "bevel_drive.stl",
+   "part": "bevel_drive",
+   "qty": 1,
+   "group": "2 механика",
+   "down": "-y",
+   "size": [
+    26.8,
+    26.8,
+    24.5
+   ],
+   "volume_cm3": 3.2,
+   "extruded_cm3": 2.8,
+   "mass_g": 3.4,
+   "contact_cm2": 1.2,
+   "overhang_cm2": 2.2,
+   "tris": 2590
+  },
+  {
+   "file": "knob.stl",
+   "part": "knob",
+   "qty": 1,
+   "group": "2 механика",
+   "down": "-y",
+   "size": [
+    36.0,
+    36.0,
+    60.5
+   ],
+   "volume_cm3": 18.0,
+   "extruded_cm3": 6.4,
+   "mass_g": 7.9,
+   "contact_cm2": 9.8,
+   "overhang_cm2": 0.6,
+   "tris": 546
+  },
+  {
+   "file": "drive_pin.stl",
+   "part": "drive_pin",
+   "qty": 1,
+   "group": "2 механика",
+   "down": "-z",
+   "size": [
+    4.0,
+    4.0,
+    16.0
+   ],
+   "volume_cm3": 0.2,
+   "extruded_cm3": 0.2,
+   "mass_g": 0.2,
+   "contact_cm2": 0.1,
+   "overhang_cm2": 0.0,
+   "tris": 76
+  },
+  {
+   "file": "turntable_disc.stl",
+   "part": "turntable_disc",
+   "qty": 1,
+   "group": "2 механика",
+   "down": "+z",
+   "size": [
+    210.0,
+    210.0,
+    9.5
+   ],
+   "volume_cm3": 190.5,
+   "extruded_cm3": 78.5,
+   "mass_g": 97.3,
+   "contact_cm2": 344.5,
+   "overhang_cm2": 1.7,
+   "tris": 798
+  },
+  {
+   "file": "button_cap_x2.stl",
+   "part": "button_cap",
+   "qty": 2,
+   "group": "2 механика",
+   "down": "-z",
+   "size": [
+    26.0,
+    15.0,
+    26.0
+   ],
+   "volume_cm3": 3.2,
+   "extruded_cm3": 2.0,
+   "mass_g": 2.5,
+   "contact_cm2": 0.8,
+   "overhang_cm2": 1.5,
+   "tris": 657
+  },
+  {
+   "file": "switch_plate.stl",
+   "part": "switch_plate",
+   "qty": 1,
+   "group": "2 механика",
+   "down": "+y",
+   "size": [
+    56.0,
+    34.8,
+    19.6
+   ],
+   "volume_cm3": 7.1,
+   "extruded_cm3": 5.5,
+   "mass_g": 6.8,
+   "contact_cm2": 18.3,
+   "overhang_cm2": 0.0,
+   "tris": 2204
+  },
+  {
+   "file": "plate_keeper.stl",
+   "part": "plate_keeper",
+   "qty": 1,
+   "group": "2 механика",
+   "down": "-y",
+   "size": [
+    65.0,
+    35.5,
+    3.2
+   ],
+   "volume_cm3": 2.8,
+   "extruded_cm3": 2.2,
+   "mass_g": 2.7,
+   "contact_cm2": 8.6,
+   "overhang_cm2": 0.0,
+   "tris": 64
+  },
+  {
+   "file": "tool_square_key.stl",
+   "part": "tool_square_key",
+   "qty": 1,
+   "group": "9 крепёж",
+   "down": "-z",
+   "size": [
+    78.0,
+    40.0,
+    8.0
+   ],
+   "volume_cm3": 4.9,
+   "extruded_cm3": 2.9,
+   "mass_g": 3.5,
+   "contact_cm2": 7.3,
+   "overhang_cm2": 0.0,
+   "tris": 36
+  },
+  {
+   "file": "tool_square_driver.stl",
+   "part": "tool_square_driver",
+   "qty": 1,
+   "group": "9 крепёж",
+   "down": "-x",
+   "size": [
+    16.7,
+    16.7,
+    70.0
+   ],
+   "volume_cm3": 9.4,
+   "extruded_cm3": 3.8,
+   "mass_g": 4.8,
+   "contact_cm2": 2.1,
+   "overhang_cm2": 0.0,
+   "tris": 496
+  },
+  {
+   "file": "acc_L_shelf5.stl",
+   "part": "acc_L_shelf5",
+   "qty": 1,
+   "group": "8 аксессуары",
+   "down": "-y",
+   "size": [
+    74.4,
+    42.0,
+    176.0
+   ],
+   "volume_cm3": 85.6,
+   "extruded_cm3": 46.7,
+   "mass_g": 58.0,
+   "contact_cm2": 10.2,
+   "overhang_cm2": 19.5,
+   "tris": 1858
+  },
+  {
+   "file": "acc_L_bottles4.stl",
+   "part": "acc_L_bottles4",
+   "qty": 1,
+   "group": "8 аксессуары",
+   "down": "-y",
+   "size": [
+    58.4,
+    62.0,
+    136.0
+   ],
+   "volume_cm3": 88.1,
+   "extruded_cm3": 47.7,
+   "mass_g": 59.2,
+   "contact_cm2": 23.0,
+   "overhang_cm2": 25.3,
+   "tris": 2218
+  },
+  {
+   "file": "acc_L_tools3.stl",
+   "part": "acc_L_tools3",
+   "qty": 1,
+   "group": "8 аксессуары",
+   "down": "-y",
+   "size": [
+    44.4,
+    42.0,
+    96.0
+   ],
+   "volume_cm3": 34.1,
+   "extruded_cm3": 17.3,
+   "mass_g": 21.4,
+   "contact_cm2": 3.8,
+   "overhang_cm2": 7.2,
+   "tris": 1784
+  },
+  {
+   "file": "acc_L_hook1_x3.stl",
+   "part": "acc_L_hook1",
+   "qty": 3,
+   "group": "8 аксессуары",
+   "down": "-y",
+   "size": [
+    48.4,
+    60.0,
+    18.0
+   ],
+   "volume_cm3": 8.2,
+   "extruded_cm3": 4.7,
+   "mass_g": 5.9,
+   "contact_cm2": 2.2,
+   "overhang_cm2": 4.4,
+   "tris": 442
+  },
+  {
+   "file": "acc_R_airbrush2_x2.stl",
+   "part": "acc_R_airbrush2",
+   "qty": 2,
+   "group": "8 аксессуары",
+   "down": "+z",
+   "size": [
+    64.4,
+    56.0,
+    42.0
+   ],
+   "volume_cm3": 17.3,
+   "extruded_cm3": 9.5,
+   "mass_g": 11.8,
+   "contact_cm2": 2.1,
+   "overhang_cm2": 9.2,
+   "tris": 812
+  },
+  {
+   "file": "acc_R_hook1.stl",
+   "part": "acc_R_hook1",
+   "qty": 1,
+   "group": "8 аксессуары",
+   "down": "-y",
+   "size": [
+    48.4,
+    60.0,
+    18.0
+   ],
+   "volume_cm3": 8.2,
+   "extruded_cm3": 4.7,
+   "mass_g": 5.9,
+   "contact_cm2": 2.2,
+   "overhang_cm2": 4.4,
+   "tris": 442
+  },
+  {
+   "file": "acc_R_shelf5.stl",
+   "part": "acc_R_shelf5",
+   "qty": 1,
+   "group": "8 аксессуары",
+   "down": "-y",
+   "size": [
+    74.4,
+    42.0,
+    176.0
+   ],
+   "volume_cm3": 85.6,
+   "extruded_cm3": 46.7,
+   "mass_g": 58.0,
+   "contact_cm2": 10.2,
+   "overhang_cm2": 19.5,
+   "tris": 1858
+  },
+  {
+   "file": "bolt_26_x18.stl",
+   "part": "bolt_26",
+   "qty": 18,
+   "group": "9 крепёж",
+   "down": "+z",
+   "size": [
+    16.0,
+    16.0,
+    31.0
+   ],
+   "volume_cm3": 2.5,
+   "extruded_cm3": 1.5,
+   "mass_g": 1.9,
+   "contact_cm2": 1.6,
+   "overhang_cm2": 0.4,
+   "tris": 4274
+  },
+  {
+   "file": "bolt_18_x33.stl",
+   "part": "bolt_18",
+   "qty": 33,
+   "group": "9 крепёж",
+   "down": "+z",
+   "size": [
+    16.0,
+    16.0,
+    23.0
+   ],
+   "volume_cm3": 2.0,
+   "extruded_cm3": 1.3,
+   "mass_g": 1.6,
+   "contact_cm2": 1.6,
+   "overhang_cm2": 0.4,
+   "tris": 3026
+  },
+  {
+   "file": "axle_18.stl",
+   "part": "axle_18",
+   "qty": 1,
+   "group": "9 крепёж",
+   "down": "+z",
+   "size": [
+    16.0,
+    16.0,
+    23.0
+   ],
+   "volume_cm3": 2.0,
+   "extruded_cm3": 1.3,
+   "mass_g": 1.6,
+   "contact_cm2": 1.6,
+   "overhang_cm2": 0.4,
+   "tris": 3026
+  },
+  {
+   "file": "retainer_9.stl",
+   "part": "retainer_9",
+   "qty": 1,
+   "group": "9 крепёж",
+   "down": "+z",
+   "size": [
+    22.0,
+    22.0,
+    12.0
+   ],
+   "volume_cm3": 1.6,
+   "extruded_cm3": 1.2,
+   "mass_g": 1.5,
+   "contact_cm2": 3.4,
+   "overhang_cm2": 0.4,
+   "tris": 1634
+  }
+ ],
+ "total": {
+  "files": 47,
+  "pieces": 100,
+  "mass_g": 6303,
+  "extruded_cm3": 5083,
+  "volume_cm3": 12904,
+  "plates": 19,
+  "plate_parts": [
+   [
+    "side_L",
+    "drive_pin"
+   ],
+   [
+    "side_R"
+   ],
+   [
+    "side_liner_L"
+   ],
+   [
+    "side_liner_R"
+   ],
+   [
+    "base_R",
+    "cassette_L",
+    "button_cap",
+    "bolt_26"
+   ],
+   [
+    "base_L",
+    "rear_roof_L",
+    "rear_roof_R",
+    "tool_square_key",
+    "tool_square_driver"
+   ],
+   [
+    "roof_L",
+    "cassette_R",
+    "plate_keeper",
+    "switch_plate",
+    "bevel_drive",
+    "retainer_9",
+    "bolt_26"
+   ],
+   [
+    "roof_R",
+    "acc_R_airbrush2",
+    "acc_L_shelf5",
+    "acc_R_shelf5",
+    "bolt_26"
+   ],
+   [
+    "ceiling_L",
+    "rear_base_L",
+    "rear_base_R",
+    "acc_L_bottles4",
+    "bolt_26"
+   ],
+   [
+    "ceiling_R",
+    "acc_L_hook1",
+    "acc_R_hook1",
+    "acc_L_tools3",
+    "bolt_26",
+    "bolt_18"
+   ],
+   [
+    "floor_L",
+    "pinion_bevel",
+    "knob",
+    "bolt_18",
+    "axle_18"
+   ],
+   [
+    "floor_R"
+   ],
+   [
+    "back_panel_L"
+   ],
+   [
+    "back_panel_R"
+   ],
+   [
+    "filter_support_L"
+   ],
+   [
+    "filter_support_R"
+   ],
+   [
+    "turntable_disc"
+   ],
+   [
+    "rear_side_L",
+    "rear_side_R"
+   ],
+   [
+    "table_gear",
+    "idler_gear"
+   ]
+  ],
+  "assumptions": {
+   "density": 1.24,
+   "wall_mm": 0.84,
+   "top_mm": 1.0,
+   "bottom_mm": 0.6,
+   "infill": 0.15
+  }
+ }
+}

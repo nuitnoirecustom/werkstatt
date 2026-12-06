@@ -1,0 +1,126 @@
+{
+ "gears": {
+  "pinion": 16,
+  "idler": 64,
+  "table": 80,
+  "bevel": 12,
+  "module": 2.0,
+  "knob_height": 26.5,
+  "knob_d": 36.0,
+  "dist_PI": 80.1,
+  "dist_IT": 144.1,
+  "ratio": 5.0
+ },
+ "pegboard": {
+  "slots_per_side": 84,
+  "slots_roof": 114,
+  "slot": [
+   5.0,
+   15.0
+  ],
+  "skin": 5.0,
+  "cavity_side": 21.0,
+  "cavity_roof": 25.0
+ },
+ "grille": {
+  "straight_through_open_mm2": 0.0,
+  "front_open_cm2": 593.0,
+  "rear_open_cm2": 320.8,
+  "fan_swept_cm2_two": 179.0
+ },
+ "accessories": {
+  "acc_L_shelf5": 5,
+  "acc_L_bottles4": 4,
+  "acc_L_tools3": 3,
+  "acc_L_hook1_a": 1,
+  "acc_L_hook1_b": 1,
+  "acc_L_hook1_c": 1,
+  "acc_R_airbrush2_a": 2,
+  "acc_R_airbrush2_b": 2,
+  "acc_R_hook1": 1,
+  "acc_R_shelf5": 5
+ },
+ "led": {
+  "strip_width": 10.0,
+  "channel_width": 10.6,
+  "channel_depth": 6.0,
+  "channels": 3
+ },
+ "bolts": {
+  "bolt_26": 18,
+  "bolt_18": 33,
+  "axle_18": 1,
+  "retainer_9": 1
+ },
+ "cassette_poses": 17,
+ "checks": {
+  "overall_mm": [
+   500.0,
+   445.0,
+   388.0
+  ],
+  "bed_fail": [],
+  "not_manifold": [],
+  "pairs_checked": 275,
+  "interference": [],
+  "selftest_overlap_mm3": 500.0,
+  "bolts_total": 53,
+  "bolts_not_engaged": [],
+  "bolt_pull_min_mm3": 23.72,
+  "retention": {
+   "idler_lift2": 302.23,
+   "table_lift2": 218.41,
+   "pinion_lift3": 40.78,
+   "knob_pull2_gear_on_block": 196.13,
+   "knob_pull2_pin": 72.89,
+   "knob_push2_wall": 1304.57,
+   "disc_lift_free": 0.0
+  },
+  "buttons": {
+   "button_cap_1": {
+    "pressed": 0.0,
+    "seated": 0.0,
+    "pull_blocked": 376.28
+   },
+   "button_cap_2": {
+    "pressed": 0.0,
+    "seated": 0.0,
+    "pull_blocked": 376.28
+   },
+   "plate_back1_blocked_by_keeper": 340.55,
+   "plate_forward1_blocked_by_stops": 135.87,
+   "keeper_back1_blocked": 164.01
+  },
+  "cassette_removal_worst_mm3": 0.0,
+  "cassette_straight_pull_blocked_mm3": 2634.0,
+  "motion_worst_mm3": {
+   "bevel_drive|pinion_bevel": 0.0,
+   "pinion_bevel|idler_gear": 0.0,
+   "idler_gear|table_gear": 0.0
+  },
+  "motion_wrong_dir_selftest_mm3": 28.3,
+  "motion_poses_full_turn": 120,
+  "accessories_bad": [],
+  "wire_path_led_hits": [
+   [
+    "ref_led_strip_2",
+    16.0
+   ]
+  ],
+  "wire_path_jack_hits": [],
+  "wire_path_fans_hits": [],
+  "wire_probe_selftest_hits": 1,
+  "asm_parts_checked": 100,
+  "asm_samples": 1727,
+  "asm_path_fail": [],
+  "asm_driver_fail": [],
+  "asm_selftest_caught": [
+   "button_cap_1",
+   "knob"
+  ],
+  "bolts_where_T_handle_cannot_turn": 31,
+  "printed_parts": 100,
+  "volume_cm3": 12904,
+  "area_cm2": 45833
+ }
+}

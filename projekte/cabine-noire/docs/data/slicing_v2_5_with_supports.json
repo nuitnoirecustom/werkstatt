@@ -1,0 +1,386 @@
+{
+ "acc_L_bottles4": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 76.17,
+   "s": 8590,
+   "err": ""
+  }
+ },
+ "acc_L_hook1_x3": {
+  "qty": 3,
+  "light3_s1": {
+   "g": 6.46,
+   "s": 795,
+   "err": ""
+  }
+ },
+ "acc_L_shelf5": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 77.04,
+   "s": 8308,
+   "err": ""
+  }
+ },
+ "acc_L_tools3": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 33.75,
+   "s": 4739,
+   "err": ""
+  }
+ },
+ "acc_R_airbrush2_x2": {
+  "qty": 2,
+  "light3_s1": {
+   "g": 14.1,
+   "s": 1937,
+   "err": ""
+  }
+ },
+ "acc_R_hook1": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 6.46,
+   "s": 796,
+   "err": ""
+  }
+ },
+ "acc_R_shelf5": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 76.97,
+   "s": 8403,
+   "err": ""
+  }
+ },
+ "axle_18": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 2.54,
+   "s": 565,
+   "err": ""
+  }
+ },
+ "back_panel_L": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 150.75,
+   "s": 12526,
+   "err": ""
+  }
+ },
+ "back_panel_R": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 150.79,
+   "s": 12538,
+   "err": ""
+  }
+ },
+ "base_L": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 403.97,
+   "s": 29340,
+   "err": ""
+  }
+ },
+ "base_R": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 414.53,
+   "s": 29866,
+   "err": ""
+  }
+ },
+ "bevel_drive": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 5.48,
+   "s": 1189,
+   "err": ""
+  }
+ },
+ "bolt_18_x33": {
+  "qty": 33,
+  "light3_s1": {
+   "g": 2.54,
+   "s": 565,
+   "err": ""
+  }
+ },
+ "bolt_26_x18": {
+  "qty": 18,
+  "light3_s1": {
+   "g": 3.18,
+   "s": 736,
+   "err": ""
+  }
+ },
+ "button_cap_x2": {
+  "qty": 2,
+  "light3_s1": {
+   "g": 5.05,
+   "s": 892,
+   "err": ""
+  }
+ },
+ "cassette_L": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 306.27,
+   "s": 58739,
+   "err": ""
+  }
+ },
+ "cassette_R": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 303.42,
+   "s": 58198,
+   "err": ""
+  }
+ },
+ "ceiling_L": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 186.32,
+   "s": 14256,
+   "err": ""
+  }
+ },
+ "ceiling_R": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 186.39,
+   "s": 14207,
+   "err": ""
+  }
+ },
+ "drive_pin": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 0.24,
+   "s": 137,
+   "err": ""
+  }
+ },
+ "filter_support_L": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 46.54,
+   "s": 4749,
+   "err": ""
+  }
+ },
+ "filter_support_R": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 46.18,
+   "s": 4621,
+   "err": ""
+  }
+ },
+ "floor_L": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 108.05,
+   "s": 9006,
+   "err": ""
+  }
+ },
+ "floor_R": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 108.06,
+   "s": 9005,
+   "err": ""
+  }
+ },
+ "idler_gear": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 43.96,
+   "s": 4298,
+   "err": ""
+  }
+ },
+ "knob": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 15.36,
+   "s": 1998,
+   "err": ""
+  }
+ },
+ "pinion_bevel": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 5.96,
+   "s": 1124,
+   "err": ""
+  }
+ },
+ "plate_keeper": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 2.99,
+   "s": 280,
+   "err": ""
+  }
+ },
+ "rear_base_L": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 254.17,
+   "s": 24337,
+   "err": ""
+  }
+ },
+ "rear_base_R": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 229.62,
+   "s": 20125,
+   "err": ""
+  }
+ },
+ "rear_roof_L": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 173.3,
+   "s": 15816,
+   "err": ""
+  }
+ },
+ "rear_roof_R": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 171.74,
+   "s": 15822,
+   "err": ""
+  }
+ },
+ "rear_side_L": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 237.5,
+   "s": 17847,
+   "err": ""
+  }
+ },
+ "rear_side_R": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 237.52,
+   "s": 17932,
+   "err": ""
+  }
+ },
+ "retainer_9": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 1.9,
+   "s": 359,
+   "err": ""
+  }
+ },
+ "roof_L": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 307.32,
+   "s": 26619,
+   "err": ""
+  }
+ },
+ "roof_R": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 300.7,
+   "s": 25565,
+   "err": ""
+  }
+ },
+ "side_L": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 318.12,
+   "s": 28462,
+   "err": ""
+  }
+ },
+ "side_R": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 318.07,
+   "s": 28427,
+   "err": ""
+  }
+ },
+ "side_liner_L": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 190.11,
+   "s": 15737,
+   "err": ""
+  }
+ },
+ "side_liner_R": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 190.15,
+   "s": 15733,
+   "err": ""
+  }
+ },
+ "switch_plate": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 7.87,
+   "s": 1441,
+   "err": ""
+  }
+ },
+ "table_gear": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 87.02,
+   "s": 8507,
+   "err": ""
+  }
+ },
+ "test_coupon": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 25.46,
+   "s": 3191,
+   "err": ""
+  }
+ },
+ "tool_square_driver": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 7.93,
+   "s": 1723,
+   "err": ""
+  }
+ },
+ "tool_square_key": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 4.75,
+   "s": 387,
+   "err": ""
+  }
+ },
+ "turntable_disc": {
+  "qty": 1,
+  "light3_s1": {
+   "g": 77.49,
+   "s": 6298,
+   "err": ""
+  }
+ }
+}

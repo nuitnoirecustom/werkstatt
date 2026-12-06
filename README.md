@@ -14,6 +14,11 @@ On the website / Auf der Website: [nuitnoirecustom.ch/werkstatt](https://nuitnoi
   EN: [CarPlay only starts sometimes: a case after a retrofit](artikel/2026-11-carplay-retrofit/en.md) · [Website](https://nuitnoirecustom.ch/en/workshop/carplay-not-starting-after-retrofit)
 <!-- ARTIKEL:END -->
 
+## Projects / Projekte
+
+- **[Cabine Noire · Monolith](projekte/cabine-noire)** · a 3D-printable airbrush spray booth with a knob-driven turntable and printed bolts. Checked in CAD, not test-printed yet. Free to print, CC BY-NC-SA 4.0.
+  DE: 3D-druckbare Airbrush-Absaugkabine mit Drehteller und gedruckten Schrauben. Im CAD geprüft, noch nicht gedruckt. Kostenlos druckbar, CC BY-NC-SA 4.0.
+
 ## Our rules / Unsere Regeln
 
 - **Facts only.** What we read out, changed and tested. Nothing invented. A case is marked *solved* only after weeks without a fault.
@@ -32,4 +37,4 @@ Nuit Noire Custom · Seebestrass 7, 8460 Marthalen ZH · [info@nuitnoirecustom.c
 
 ---
 
-© Nuit Noire Custom. Texts and photos: all rights reserved / alle Rechte vorbehalten. Code in [`scripts/`](scripts) and [`.github/`](.github): MIT.
+© Nuit Noire Custom. Texts and photos: all rights reserved / alle Rechte vorbehalten. Code in [`scripts/`](scripts) and [`.github/`](.github): MIT. Projects in [`projekte/`](projekte) carry their own licence / Projekte in `projekte/` haben eine eigene Lizenz.
