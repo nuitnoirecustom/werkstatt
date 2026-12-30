@@ -9,6 +9,9 @@ On the website / Auf der Website: [nuitnoirecustom.ch/werkstatt](https://nuitnoi
 ## Articles / Artikel
 
 <!-- ARTIKEL:START -->
+- **2026-12-30** · Mercedes-Benz Vito (W447), 2024
+  [Rückfahrkamera im Mercedes Vito nachgerüstet: Bild auf dem Original-Radio](artikel/2026-12-vito-rueckfahrkamera/de.md) · [Website](https://nuitnoirecustom.ch/werkstatt/rueckfahrkamera-nachruesten-mercedes-vito)  
+  EN: [Reversing camera retrofit on a Mercedes Vito: picture on the original radio](artikel/2026-12-vito-rueckfahrkamera/en.md) · [Website](https://nuitnoirecustom.ch/en/workshop/reversing-camera-retrofit-mercedes-vito)
 - **2026-12-06** · Cabine Noire · Monolith
   [Cabine Noire: unsere Airbrush-Kabine aus dem 3D-Drucker, kostenlos zum Nachdrucken](artikel/2026-12-cabine-noire/de.md) · [Website](https://nuitnoirecustom.ch/werkstatt/cabine-noire-airbrush-kabine-3d-druck)  
   EN: [Cabine Noire: our 3D-printable airbrush booth, free to print](artikel/2026-12-cabine-noire/en.md) · [Website](https://nuitnoirecustom.ch/en/workshop/cabine-noire-3d-printed-airbrush-booth)

@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "id": "2026-12-vito-rueckfahrkamera",
+      "date": "2026-12-30",
+      "updated": null,
+      "status": "in-test",
+      "vehicle": "Mercedes-Benz Vito (W447), 2024",
+      "topic": "Rückfahrkamera · Audio 40 · Nachrüstung",
+      "cover": "bilder/kamera.jpg",
+      "langs": {
+        "de": {
+          "slug": "rueckfahrkamera-nachruesten-mercedes-vito",
+          "title": "Rückfahrkamera im Mercedes Vito nachgerüstet: Bild auf dem Original-Radio",
+          "description": "Mercedes Vito mit Audio 40: Kamera im dritten Bremslicht, Bild auf dem Original-Radio. Warum das Bild zweimal Streifen hatte und was jedes Mal geholfen hat.",
+          "file": "artikel/2026-12-vito-rueckfahrkamera/de.md",
+          "minutes": 3
+        },
+        "en": {
+          "slug": "reversing-camera-retrofit-mercedes-vito",
+          "title": "Reversing camera retrofit on a Mercedes Vito: picture on the original radio",
+          "description": "Mercedes Vito with Audio 40: camera in the third brake light, picture on the original radio. Why the picture had stripes twice and what fixed it each time.",
+          "file": "artikel/2026-12-vito-rueckfahrkamera/en.md",
+          "minutes": 3
+        }
+      }
+    },
+    {
       "id": "2026-12-cabine-noire",
       "date": "2026-12-06",
       "updated": null,
